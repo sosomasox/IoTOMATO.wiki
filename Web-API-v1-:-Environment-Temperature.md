@@ -8,23 +8,23 @@ If your application has the appropriate access, your calls to a time series endp
 There are four acceptable formats for retrieving time series data:
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature
+GET http://172.29.156.52/iotomato/api/v1/environment/temperature
 ```
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/[end-date]/[detail-level]
+GET http://172.29.156.52/iotomato/api/v1/environment/device/[device-id]/temperature/date/[date]/[end-date]/[detail-level]
 ```
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/[end-date]/[detail-level]/time/[start-time]/[end-time]
+GET http://172.29.156.52/iotomato/api/v1/environment/device/[device-id]/temperature/date/[date]/[end-date]/[detail-level]/time/[start-time]/[end-time]
 ```
 
 ``` 
-GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/1d/[detail-level]
+GET http://172.29.156.52/iotomato/api/v1/environment/device/[device-id]/temperature/date/[date]/1d/[detail-level]
 ```
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/1d/[detail-level]/time/[start-time]/[end-time]
+GET http://172.29.156.52/iotomato/api/v1/environment/device/[device-id]/temperature/date/[date]/1d/[detail-level]/time/[start-time]/[end-time]
 ```
 
 ### Parameters
@@ -38,7 +38,7 @@ GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperat
 
 ### Example Request
 ```
-GET http://172.29.156.52/iotomato/api/v1/environment/temperature/date/2020-03-10/1d/1sec/time/00:00:00/00:00:10  
+
 ```
 
 ### Example Response
