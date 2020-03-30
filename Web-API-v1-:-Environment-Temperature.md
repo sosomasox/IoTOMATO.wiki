@@ -12,19 +12,19 @@ GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperat
 ```
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/[end-date]/[detail-level]  
+GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/[end-date]/[detail-level]
 ```
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/[end-date]/[detail-level]/time/[start-time]/[end-time] 
+GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/[end-date]/[detail-level]/time/[start-time]/[end-time]
 ```
 
 ``` 
-GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/1d/[detail-level] 
+GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/1d/[detail-level]
 ```
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/1d/[detail-level]/time/[start-time]/[end-time]  
+GET http://172.29.156.52/iotomato/api/v1/device/[device-id]/environment/temperature/date/[date]/1d/[detail-level]/time/[start-time]/[end-time]
 ```
 
 ### Parameters
