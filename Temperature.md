@@ -8,10 +8,11 @@ If your application has the appropriate access, your calls to a time series endp
 There are four acceptable formats for retrieving time series data:
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/temperature/date/[date]/[end-date]/[detail-level]  
-GET http://172.29.156.52/iotomato/api/v1/temperature/date/[date]/[end-date]/[detail-level]/time/[start-time]/[end-time]  
-GET http://172.29.156.52/iotomato/api/v1/temperature/date/[date]/1d/[detail-level] 
-GET http://172.29.156.52/iotomato/api/v1/temperature/date/[date]/1d/[detail-level]/time/[start-time]/[end-time]  
+GET http://172.29.156.52/iotomato/api/v1/environment/temperature
+GET http://172.29.156.52/iotomato/api/v1/environment/temperature/date/[date]/[end-date]/[detail-level]  
+GET http://172.29.156.52/iotomato/api/v1/environment/temperature/date/[date]/[end-date]/[detail-level]/time/[start-time]/[end-time]  
+GET http://172.29.156.52/iotomato/api/v1/environment/temperature/date/[date]/1d/[detail-level] 
+GET http://172.29.156.52/iotomato/api/v1/environment/temperature/date/[date]/1d/[detail-level]/time/[start-time]/[end-time]  
 ```
 
 ### Parameters
@@ -24,53 +25,10 @@ GET http://172.29.156.52/iotomato/api/v1/temperature/date/[date]/1d/[detail-leve
 
 ### Example Request
 ```
-GET http://172.29.156.52/iotomato/api/v1/temperature/date/2020-03-10/1d/1sec/time/00:00:00/00:00:10  
+GET http://172.29.156.52/iotomato/api/v1/environment/temperature/date/2020-03-10/1d/1sec/time/00:00:00/00:00:10  
 ```
 
 ### Example Response
 ```
-{
- "temperature": [
-  {
-   "timestamp": "2020-03-10 00:00:00",
-   "temperature": 20.45
-  },
-  {
-   "timestamp": "2020-03-10 00:00:01",
-   "temperature": 20.45
-  },
-  {
-   "timestamp": "2020-03-10 00:00:02",
-   "temperature": 20.45
-  },
-  {
-   "timestamp": "2020-03-10 00:00:03",
-   "temperature": 20.45
-  },
-  {
-   "timestamp": "2020-03-10 00:00:04",
-   "temperature": 20.45
-  },
-  {
-   "timestamp": "2020-03-10 00:00:05",
-   "temperature": 20.45
-  },
-  {
-   "timestamp": "2020-03-10 00:00:06",
-   "temperature": 20.45
-  },
-  {
-   "timestamp": "2020-03-10 00:00:07",
-   "temperature": 20.45
-  },
-  {
-   "timestamp": "2020-03-10 00:00:08",
-   "temperature": 20.45
-  },
-  {
-   "timestamp": "2020-03-10 00:00:09",
-   "temperature": 20.45
-  }
- ]
-}
+
 ```
