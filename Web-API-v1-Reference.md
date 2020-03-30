@@ -14,5 +14,5 @@ Anyone who can access to our university internal network can develop an applicat
 
 ## 土壌データ
 ### [VWC]()
-### [**EC**]()
-### [**Temperature**]()
+### [EC]()
+### [温度]()
