@@ -1,8 +1,9 @@
 ## 概要
-IoTOMATOではデバイス部のセンシングデバイスから収集したデータをローカルサービス部で稼働しているサーバから取得するインターフェースとしてWeb APIを公開しています。
-本　では　v1 の使用について解説しています。
-IoTOMATO provides a Web API for accessing data from IoTOMATO devices.  
-Anyone who can access to our university internal network can develop an application to access a IoTOMATO devices's data on their behalf.
+IoTOMATOでは、デバイス部のセンシングデバイスから収集したデータをローカルサービス部で稼働しているサーバから取得するためのAPIを公開しています。  
+学内ネットワークに接続されている場合、センサーデータを取得することができます。  
+本ページでは、Web API version 1で取得可能なセンサーデータの種類について解説しています。  
+各センサーデータの取得に対するAPIの仕様に関しましては　
+
 
 ## 取得可能なデータの種類
 
