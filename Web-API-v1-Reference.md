@@ -3,7 +3,7 @@
 IoTOMATO provides a Web API for accessing data from IoTOMATO devices.  
 Anyone who can access to our university internal network can develop an application to access a IoTOMATO devices's data on their behalf.
 
-# Environment
+# 環境データ
 ## [**Temperature**]()
 ## [**Humidity**]()
 ## [**Pressure**]()
@@ -11,7 +11,7 @@ Anyone who can access to our university internal network can develop an applicat
 ## [**CO2**]()
 ## [**Water Level**]()
 
-# Soil
+# 土壌データ
 ## [**VWC**]()
 ## [**EC**]()
 ## [**Temperature**]()
