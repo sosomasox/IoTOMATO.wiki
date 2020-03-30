@@ -8,10 +8,10 @@ If your application has the appropriate access, your calls to a time series endp
 There are four acceptable formats for retrieving time series data:
 
 ```
-GET http://172.29.156.52/leaf-eye/api/v0/temperature/date/[date]/[end-date]/[detail-level]  
-GET http://172.29.156.52/leaf-eye/api/v0/temperature/date/[date]/[end-date]/[detail-level]/time/[start-time]/[end-time]  
-GET http://172.29.156.52/leaf-eye/api/v0/temperature/date/[date]/1d/[detail-level] 
-GET http://172.29.156.52/leaf-eye/api/v0/temperature/date/[date]/1d/[detail-level]/time/[start-time]/[end-time]  
+GET http://172.29.156.52/iotomato/api/v1/temperature/date/[date]/[end-date]/[detail-level]  
+GET http://172.29.156.52/iotomato/api/v1/temperature/date/[date]/[end-date]/[detail-level]/time/[start-time]/[end-time]  
+GET http://172.29.156.52/iotomato/api/v1/temperature/date/[date]/1d/[detail-level] 
+GET http://172.29.156.52/iotomato/api/v1/temperature/date/[date]/1d/[detail-level]/time/[start-time]/[end-time]  
 ```
 
 ### Parameters
@@ -24,7 +24,7 @@ GET http://172.29.156.52/leaf-eye/api/v0/temperature/date/[date]/1d/[detail-leve
 
 ### Example Request
 ```
-GET http://172.29.156.52/leaf-eye/api/v0/temperature/date/2020-03-10/1d/1sec/time/00:00:00/00:00:10  
+GET http://172.29.156.52/iotomato/api/v1/temperature/date/2020-03-10/1d/1sec/time/00:00:00/00:00:10  
 ```
 
 ### Example Response
