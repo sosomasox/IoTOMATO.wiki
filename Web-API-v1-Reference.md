@@ -6,7 +6,7 @@ Anyone who can access to our university internal network can develop an applicat
 
 ## 環境データ
 -  [温度]()
-### [**湿度**]()
+- [**湿度**]()
 ### [**気圧**]()
 ### [**光**]()
 ### [**二酸化炭素濃度**]()
