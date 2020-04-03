@@ -14,6 +14,58 @@ GET http://172.29.156.52/iotomato/api/v1/devices
 GET http://172.29.156.52/iotomato/api/v1/devices/[device-id]
 ```
 
+
+
+```
+{
+  "response": [
+    {
+      "device_id": "1",
+      "sensors": [
+        "temperature",
+        "humidity",
+        "pressure",
+        "light",
+        "co2",
+        "water_level"
+      ],
+      "sensing_interval": 3
+    },
+    {
+      "device_id": "2",
+      "sensors": [
+        "temperature",
+        "humidity",
+        "light"
+      ],
+      "sensing_interval": 3
+    },
+    {
+      "device_id": "3",
+      "sensors": [
+        "temperature",
+        "humidity",
+        "light"
+      ],
+      "sensing_interval": 3
+    },
+    {
+      "device_id": "4",
+      "sensors": [
+        "temperature",
+        "humidity",
+        "pressure"
+      ],
+      "sensing_interval": 1
+    }   
+  ]
+}
+
+   
+```
+
+
+
 | パラメータ | 必須 | 説明 |
 |---|---|---|
 | **device-id**    | 必須  | 各センシングデバイスにつけられているユニークなID |
