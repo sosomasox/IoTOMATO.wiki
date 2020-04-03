@@ -16,6 +16,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment
 ```
 
 ### リクエストの例
+**説明**  
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment
 ```
@@ -55,6 +56,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]
 
 
 ### リクエストの例
+**説明**  
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment/devices
 ```
@@ -105,6 +107,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices
 
 
 ### リクエストの例
+**説明**  
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment/devices/1
 ```
