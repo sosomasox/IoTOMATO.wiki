@@ -1,26 +1,26 @@
+## 概要
+IoTOMATOのデバイス部では植物や野菜などを取り巻く _**"環境"**_ に関する**環境データ**を収集しています。
 
-## エンドポイントの形式
-```
-GET http://172.29.156.52/iotomato/api/v1/environment
-GET http://172.29.156.52/iotomato/api/v1/environment/devices
-GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]
-```
-
-| パラメータ | 必須 | 説明 |
-|---|---|---|
-| **device-id** | 必須  | 各センシングデバイスにつけられているユニークなID |
+下記に示すエンドポイントに対してGETリクエストを送ることで、温度の時系列データを取得することができます。
+エンドポイントのパラメータの一つであるデバイスIDを指定することで、複数あるデバイスの中から特定のデバイスに対してデータの取得を行うことができます。
+また、エンドポイントのパラメータ対して特定の日付や時間、データ取得間隔を指定することでデータ取得を柔軟に行うことができます。
 
 
 
+## 環境データに関するデータの取得
 
 
-
-## リクエストの例
+### エンドポイントの形式
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment
 ```
 
-## レスポンスの例
+### リクエストの例
+```
+GET http://172.29.156.52/iotomato/api/v1/environment
+```
+
+### レスポンスの例
 ```
 {
   "response": 
@@ -40,13 +40,27 @@ GET http://172.29.156.52/iotomato/api/v1/environment
 
 
 
-## リクエストの例
+### 環境データを収集するセンシングデバイスに関するデータの取得
+
+
+### エンドポイントの形式
+```
+GET http://172.29.156.52/iotomato/api/v1/environment/devices
+GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]
+```
+
+| パラメータ | 必須 | 説明 |
+|---|---|---|
+| **device-id** | 必須  | 各センシングデバイスにつけられているユニークなID |
+
+
+### リクエストの例
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment/devices
 ```
 
 
-## レスポンスの例
+### レスポンスの例
 ```
 {
   "response": [
@@ -90,14 +104,13 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices
 ```
 
 
-
-## リクエストの例
+### リクエストの例
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment/devices/1
 ```
 
 
-## レスポンスの例
+### レスポンスの例
 ```
 {
   "response": 
@@ -114,5 +127,3 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1
     }
 }
 ```
-
-
