@@ -9,9 +9,9 @@
 データ取得に関するエンドポイントに対しては3つの形式に対応しています。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/devices/[device-id]/temperature
-GET http://172.29.156.52/iotomato/api/v1/devices/[device-id]/temperature/date/[start-date]/[end-date]/[detail-level]
-GET http://172.29.156.52/iotomato/api/v1/devices/[device-id]/temperature/date/[start-date]/[end-date]/[detail-level]/time/[start-time]/[end-time]
+GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]/temperature
+GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]/temperature/date/[start-date]/[end-date]/[detail-level]
+GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]/temperature/date/[start-date]/[end-date]/[detail-level]/time/[start-time]/[end-time]
 ```
 
 | パラメータ | 必須 | 説明 |
@@ -30,7 +30,7 @@ GET http://172.29.156.52/iotomato/api/v1/devices/[device-id]/temperature/date/[s
 デバイスIDが1のセンシングデバイスからリクエスト発生時における最新のデータを20件取得する。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature
+GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature
 ```
 
 
@@ -132,7 +132,7 @@ GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature
 デバイスIDが1のセンシングデバイスから2020年3月31日の終日に対するデータを1時間間隔で取得する。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/1day/1hour
+GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/2020-03-31/1day/1hour
 ```
 
 
@@ -252,7 +252,7 @@ GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/1
 デバイスIDが1のセンシングデバイスから2020年3月31日から2020年4月1日までのデータを1時間間隔で取得する。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/2020-04-01/1hour
+GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/2020-03-31/2020-04-01/1hour
 ```
 
 
@@ -473,7 +473,7 @@ GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/2
 デバイスIDが1のセンシングデバイスから2020年3月31日21時から2020年4月1日3時までのデータを1時間間隔で取得する。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/2020-04-01/1hour/time/21:00/03:00
+GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/2020-03-31/2020-04-01/1hour/time/21:00/03:00
 ```
 
 
