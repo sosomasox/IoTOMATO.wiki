@@ -5,6 +5,17 @@ IoTOMATOでは、デバイス部のセンシングデバイスから収集した
 **センサーデータを取得する各APIの仕様に関しましてはセンサーデータの種類に対して張られているリンクから閲覧できます。**
 
 
+
+## エンドポイントの形式
+データ取得に関するエンドポイントに対しては3つの形式に対応しています。
+
+```
+GET http://172.29.156.52/iotomato/api/v1/devices
+GET http://172.29.156.52/iotomato/api/v1/devices/[device-id]
+```
+
+
+
 ## センサデータの種類
 - ### [温度](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1-:-%E6%B8%A9%E5%BA%A6) \[℃\]
 - ### [湿度](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1-:-%E6%B9%BF%E5%BA%A6) \[％\]
