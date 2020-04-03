@@ -14,6 +14,9 @@ GET http://172.29.156.52/iotomato/api/v1/devices
 GET http://172.29.156.52/iotomato/api/v1/devices/[device-id]
 ```
 
+| パラメータ | 必須 | 説明 |
+|---|---|---|
+| **device-id**    | 必須  | 各センシングデバイスにつけられているユニークなID |
 
 
 ## センサデータの種類
