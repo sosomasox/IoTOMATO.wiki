@@ -9,14 +9,14 @@
 データ取得に関するエンドポイントに対しては3つの形式に対応しています。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/environment/device/[device-id]/humidity
-GET http://172.29.156.52/iotomato/api/v1/environment/device/[device-id]/humidity/date/[start-date]/[end-date]/[detail-level]
-GET http://172.29.156.52/iotomato/api/v1/environment/device/[device-id]/humidity/date/[start-date]/[end-date]/[detail-level]/time/[start-time]/[end-time]
+GET http://172.29.156.52/iotomato/api/v1/devices/[devices-id]/humidity
+GET http://172.29.156.52/iotomato/api/v1/devices/[devices-id]/humidity/date/[start-date]/[end-date]/[detail-level]
+GET http://172.29.156.52/iotomato/api/v1/devices/[devices-id]/humidity/date/[start-date]/[end-date]/[detail-level]/time/[start-time]/[end-time]
 ```
 
 | パラメータ | 必須 | 説明 |
 |---|---|---|
-| **device-id**    | 必須  | 各センシングデバイスにつけられているユニークなID |
+| **devices-id**    | 必須  | 各センシングデバイスにつけられているユニークなID |
 | **start-date**   | 必須  | データに対する取得期間の開始日 <br> フォーマットは**yyyy-mm-dd**で日付を指定するか取得したいデータが本日の場合は**today**でも可能  |
 | **end-date**     | 必須  | データに対する取得期間の終了日 <br> フォーマットは**yyyy-mm-dd**で日付を指定するか取得したいデータが終日の場合は**1day**でも可能  |
 | **detail-level** | 省略可 | データ取得の間隔 <br> 取得間隔は1秒、30秒、1分、30分、1時間の中から指定が可能 <br> フォーマットは **1sec**, **30sec**, **1min**, **30min**, **1hour** <br> このパラメータが省略された場合のデータ取得間隔は30分 |
@@ -30,7 +30,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/device/[device-id]/humidity
 デバイスIDが1のセンシングデバイスからリクエスト発生時における最新のデータを20件取得する。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/environment/device/1/humidity
+GET http://172.29.156.52/iotomato/api/v1/devices/1/humidity
 ```
 
 
@@ -132,7 +132,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/device/1/humidity
 デバイスIDが1のセンシングデバイスから2020年3月31日の終日に対するデータを1時間間隔で取得する。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/environment/device/1/humidity/date/2020-03-31/1day/1hour
+GET http://172.29.156.52/iotomato/api/v1/devices/1/humidity/date/2020-03-31/1day/1hour
 ```
 
 
@@ -251,7 +251,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/device/1/humidity/date/2020
 デバイスIDが1のセンシングデバイスから2020年3月31日から2020年4月1日までのデータを1時間間隔で取得する。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/environment/device/1/humidity/date/2020-03-31/2020-04-01/1hour
+GET http://172.29.156.52/iotomato/api/v1/devices/1/humidity/date/2020-03-31/2020-04-01/1hour
 ```
 
 
@@ -470,7 +470,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/device/1/humidity/date/2020
 デバイスIDが1のセンシングデバイスから2020年3月31日21時から2020年4月1日3時までのデータを1時間間隔で取得する。
 
 ```
-GET http://172.29.156.52/iotomato/api/v1/environment/device/1/humidity/date/2020-03-31/2020-04-01/1hour/time/21:00/03:00
+GET http://172.29.156.52/iotomato/api/v1/devices/1/humidity/date/2020-03-31/2020-04-01/1hour/time/21:00/03:00
 ```
 
 
