@@ -1,4 +1,4 @@
-## 温度の時系列データの取得
+## 温度データの取得
 下記に示すエンドポイントに対してGETリクエストを送ることで、温度の時系列データを取得することができます。  
 エンドポイントのパラメータの一つであるデバイスIDを指定することで、複数あるデバイスの中から特定のデバイスに対してデータの取得を行うことができます。  
 また、エンドポイントのパラメータ対して特定の日付や時間、データ取得間隔を指定することでデータ取得を柔軟に行うことができます。
@@ -140,7 +140,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 ```
 {
  "response": [
-  { 
+  {
     "date": "2020-03-31",
     "temperature": [
     {
@@ -260,7 +260,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 ```
 {
  "response": [
-  { 
+  {
     "date": "2020-03-31",
     "temperature": [
     {
@@ -361,7 +361,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
     }
    ]
   },
-  { 
+  {
     "date": "2020-04-01",
     "temperature": [
     {
@@ -481,7 +481,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 ```
 {
  "response": [
-  { 
+  {
     "date": "2020-03-31",
     "temperature": [
     {
@@ -498,7 +498,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
     }
    ]
   },
-  { 
+  {
     "date": "2020-04-01",
     "temperature": [
     {
