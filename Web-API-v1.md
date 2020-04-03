@@ -1,1 +1,1 @@
-[リンクの変更](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9AReference)
+[リンク場所の変更](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9AReference)
