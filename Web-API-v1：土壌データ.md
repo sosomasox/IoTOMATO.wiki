@@ -25,14 +25,11 @@ GET http://172.29.156.52/iotomato/api/v1/soil
 {
   "response": 
     {
-       "devices_num": 4,
+       "devices_num": 1,
        "sensor_type": [
-        "temperature",
-        "humidity",
-        "pressure",
-        "light",
-        "co2",
-        "water_level"
+         "vwc",
+         "ec",
+         "temperature"
        ]
     }
 }
@@ -71,38 +68,11 @@ GET http://172.29.156.52/iotomato/api/v1/soil/devices
     {
       "device_id": "1",
       "sensors": [
-        "temperature",
-        "humidity",
-        "pressure",
-        "light",
-        "co2",
-        "water_level"
+         "vwc",
+         "ec",
+         "temperature"
       ]
-    },
-    {
-      "device_id": "2",
-      "sensors": [
-        "temperature",
-        "humidity",
-        "light"
-      ]
-    },
-    {
-      "device_id": "3",
-      "sensors": [
-        "temperature",
-        "humidity",
-        "light"
-      ]
-    },
-    {
-      "device_id": "4",
-      "sensors": [
-        "temperature",
-        "humidity",
-        "pressure"
-      ]
-    }   
+    }
   ]
 }
 ```
@@ -124,12 +94,9 @@ GET http://172.29.156.52/iotomato/api/v1/soil/devices/1
     {
       "device_id": "1",
       "sensors": [
-        "temperature",
-        "humidity",
-        "pressure",
-        "light",
-        "co2",
-        "water_level"
+         "vwc",
+         "ec",
+         "temperature"
       ]
     }
 }
