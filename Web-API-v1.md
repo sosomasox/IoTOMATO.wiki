@@ -7,9 +7,8 @@ IoTOMATOでは、デバイス部のセンシングデバイスから収集した
 
 
 ## エンドポイントの形式
-データ取得に関するエンドポイントに対しては3つの形式に対応しています。
-環境データ
 ```
+GET http://172.29.156.52/iotomato/api/v1/environment
 GET http://172.29.156.52/iotomato/api/v1/environment/devices
 GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]
 ```
@@ -19,6 +18,32 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]
 | **device-id**    | 必須  | 各センシングデバイスにつけられているユニークなID |
 
 
+
+
+
+
+## リクエストの例
+```
+GET http://172.29.156.52/iotomato/api/v1/environment
+```
+
+## レスポンスの例
+```
+{
+  "response": 
+    {
+       "device_num": 4,
+       "sensor_type": [
+        "temperature",
+        "humidity",
+        "pressure",
+        "light",
+        "co2",
+        "water_level"
+       ]
+    }
+}
+```
 
 
 
