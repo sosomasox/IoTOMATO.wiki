@@ -6,6 +6,9 @@ IoTOMATOのデバイス部では植物や野菜などを取り巻く環境に関
 
 
 ## 環境データに関して
+データを取得することができます
+
+[こちら](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E7%92%B0%E5%A2%83%E3%83%87%E3%83%BC%E3%82%BF)を参照してください。
 
 
 ### 環境データに関するセンサーデータの取得方法について
@@ -21,6 +24,9 @@ IoTOMATOのデバイス部では植物や野菜などを取り巻く環境に関
 
 
 ## 土壌データに関して
+データを取得することができます
+
+[こちら](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E5%9C%9F%E5%A3%8C%E3%83%87%E3%83%BC%E3%82%BF)を参照してください。
 
 
 ### 土壌データに関するセンサーデータの取得方法について
