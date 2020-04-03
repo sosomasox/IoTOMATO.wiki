@@ -26,7 +26,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]/tempera
 
 
 ### リクエストの例
-### 説明
+#### 説明
 デバイスIDが1のセンシングデバイスからリクエスト発生時における最新のデータを20件取得する。
 
 ```
