@@ -60,8 +60,28 @@ GET http://172.29.156.52/iotomato/api/v1/devices/[device-id]
     }   
   ]
 }
+```
 
-   
+
+
+
+
+```
+{
+  "response": 
+    {
+      "device_id": "1",
+      "sensors": [
+        "temperature",
+        "humidity",
+        "pressure",
+        "light",
+        "co2",
+        "water_level"
+      ],
+      "sensing_interval": 3
+    }
+}
 ```
 
 
