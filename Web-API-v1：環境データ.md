@@ -17,9 +17,12 @@ GET http://172.29.156.52/iotomato/api/v1/environment
 
 ### リクエストの例
 **説明**  
+環境データを収集しているセンシングデバイスの個数とセンサーデータの種類を返す
+
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment
 ```
+
 
 ### レスポンスの例
 ```
@@ -57,6 +60,8 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]
 
 ### リクエストの例
 **説明**  
+環境データを収集している全てのセンシングデバイスに関するデバイスIDと搭載されているセンサーの種類を返す
+
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment/devices
 ```
@@ -108,6 +113,8 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices
 
 ### リクエストの例
 **説明**  
+環境データを収集している特定のセンシングデバイスに関するデバイスIDと搭載されているセンサーの種類を返す
+
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment/devices/1
 ```
