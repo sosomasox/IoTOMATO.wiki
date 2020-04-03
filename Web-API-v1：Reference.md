@@ -6,12 +6,12 @@ IoTOMATOのデバイス部では植物や野菜などを取り巻く環境に関
 
 
 ## 環境データに関して
-データを取得することができます
-
-[こちら](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E7%92%B0%E5%A2%83%E3%83%87%E3%83%BC%E3%82%BF)を参照してください。
+本APIでは環境データを収集しているセンシングデバイスの個数や搭載されているセンサーの種類などの環境データに関するデータを取得することができます。  
+詳細は[こちら](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E7%92%B0%E5%A2%83%E3%83%87%E3%83%BC%E3%82%BF)を参照してください。
 
 
 ### 環境データに関するセンサーデータの取得方法について
+また、本APIではデバイス部のセンシングデバイスによって収集されたセンサーデータの取得することができます。
 環境データに関するセンサーデータの取得方法につきましては下記のリンクを参照してください。
 
 - ### [温度](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E7%92%B0%E5%A2%83%E3%83%87%E3%83%BC%E3%82%BF%E3%80%80%E6%B8%A9%E5%BA%A6) \[℃\]
@@ -24,12 +24,12 @@ IoTOMATOのデバイス部では植物や野菜などを取り巻く環境に関
 
 
 ## 土壌データに関して
-データを取得することができます
-
-[こちら](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E5%9C%9F%E5%A3%8C%E3%83%87%E3%83%BC%E3%82%BF)を参照してください。
+本APIでは土壌データを収集しているセンシングデバイスの個数や搭載されているセンサーの種類などの土壌データに関するデータを取得することができます。 
+詳細は[こちら](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E5%9C%9F%E5%A3%8C%E3%83%87%E3%83%BC%E3%82%BF)を参照してください。
 
 
 ### 土壌データに関するセンサーデータの取得方法について
+また、本APIではデバイス部のセンシングデバイスによって収集されたセンサーデータの取得することができます。
 土壌データに関するセンサーデータの取得方法につきましては下記のリンクを参照してください。
 
 - ### [体積含水率](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E5%9C%9F%E5%A3%8C%E3%83%87%E3%83%BC%E3%82%BF%E3%80%80%E4%BD%93%E7%A9%8D%E5%90%AB%E6%B0%B4%E7%8E%87) \[%\]
