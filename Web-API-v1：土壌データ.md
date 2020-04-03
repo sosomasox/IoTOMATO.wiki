@@ -101,3 +101,12 @@ GET http://172.29.156.52/iotomato/api/v1/soil/devices/1
     }
 }
 ```
+
+
+
+## 土壌データに関するセンサーデータの取得方法について
+土壌データに関するセンサーデータの取得方法につきましては下記のリンクを参照してください。
+
+v1%EF%BC%9A%E5%9C%9F%E5%A3%8C%E3%83%87%E3%83%BC%E3%82%BF%E3%80%80%E4%BD%93%E7%A9%8D%E5%90%AB%E6%B0%B4%E7%8E%87) \[%\]
+- ### [電気伝導度](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E5%9C%9F%E5%A3%8C%E3%83%87%E3%83%BC%E3%82%BF%E3%80%80%E9%9B%BB%E6%B0%97%E4%BC%9D%E5%B0%8E%E5%BA%A6) \[S/m\]
+- ### [温度](https://github.com/izewfktvy533zjmn/IoTOMATO/wiki/Web-API-v1%EF%BC%9A%E5%9C%9F%E5%A3%8C%E3%83%87%E3%83%BC%E3%82%BF%E3%80%80%E6%B8%A9%E5%BA%A6) \[℃\]
