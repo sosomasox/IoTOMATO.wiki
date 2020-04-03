@@ -140,7 +140,8 @@ GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/1
 ```
 {
  "response": [
-  { "date": "2020-03-31",
+  { 
+    "date": "2020-03-31",
     "temperature": [
     {
      "timestamp": "2020-03-31 00:00:00",
@@ -259,7 +260,8 @@ GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/2
 ```
 {
  "response": [
-  { "date": "2020-03-31",
+  { 
+    "date": "2020-03-31",
     "temperature": [
     {
      "timestamp": "2020-03-31 00:00:00",
@@ -334,8 +336,8 @@ GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/2
      "value": xx.x
     },
     {
-      "timestamp": "2020-03-31 18:00:00",
-      "value": xx.x
+     "timestamp": "2020-03-31 18:00:00",
+     "value": xx.x
     },
     {
      "timestamp": "2020-03-31 19:00:00",
@@ -359,7 +361,8 @@ GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/2
     }
    ]
   },
-  { "date": "2020-04-01",
+  { 
+    "date": "2020-04-01",
     "temperature": [
     {
      "timestamp": "2020-04-01 00:00:00",
@@ -478,7 +481,8 @@ GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/2
 ```
 {
  "response": [
-  { "date": "2020-03-31",
+  { 
+    "date": "2020-03-31",
     "temperature": [
     {
      "timestamp": "2020-03-31 21:00:00",
@@ -494,7 +498,8 @@ GET http://172.29.156.52/iotomato/api/v1/devices/1/temperature/date/2020-03-31/2
     }
    ]
   },
-  { "date": "2020-04-01",
+  { 
+    "date": "2020-04-01",
     "temperature": [
     {
      "timestamp": "2020-04-01 00:00:00",
