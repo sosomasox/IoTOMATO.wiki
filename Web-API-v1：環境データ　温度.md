@@ -6,8 +6,6 @@
 
 
 ### エンドポイントの形式
-データ取得に関するエンドポイントに対しては3つの形式に対応しています。
-
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]/temperature
 GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]/temperature/date/[start-date]/[end-date]/[detail-level]
