@@ -118,7 +118,8 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/light
       "timestamp": "2020-03-31 14:33:33",
       "value": 20.6
     }
-    ]
+    ],
+    "unit": "lux"
   }
 }
 ```
@@ -237,7 +238,8 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/light/date/2020-0
       "timestamp": "2020-03-31 23:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "lux"
   }
   ]
 }
@@ -357,7 +359,8 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/light/date/2020-0
       "timestamp": "2020-03-31 23:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "lux"
   },
   {
     "date": "2020-04-01",
@@ -458,7 +461,8 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/light/date/2020-0
       "timestamp": "2020-04-31 23:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "lux"
   }
   ]
 }
@@ -494,7 +498,8 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/light/date/2020-0
       "timestamp": "2020-03-31 23:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "lux"
   },
   {
     "date": "2020-04-01",
@@ -515,7 +520,8 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/light/date/2020-0
       "timestamp": "2020-04-01 03:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "lux"
   }
   ]
 }
