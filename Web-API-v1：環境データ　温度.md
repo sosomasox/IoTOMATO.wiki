@@ -37,91 +37,91 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature
 ### レスポンスの例
 ```
 {
- "response":
- {
-   "temperature": [
+  "response":
+  {
+    "temperature": [
     {
-     "timestamp": "2020-03-31 14:34:32",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:32",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:27",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:27",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:24",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:24",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:23",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:23",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:20",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:20",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:17",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:17",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:12",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:12",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:09",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:09",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:08",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:08",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:05",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:05",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:34:02",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:34:02",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:33:59",
-     "value": 20.29
+      "timestamp": "2020-03-31 14:33:59",
+      "value": 20.29
     },
     {
-     "timestamp": "2020-03-31 14:33:56",
-     "value": 20.2
+      "timestamp": "2020-03-31 14:33:56",
+      "value": 20.2
     },
     {
-     "timestamp": "2020-03-31 14:33:53",
-     "value": 20.29
+      "timestamp": "2020-03-31 14:33:53",
+      "value": 20.29
     },
     {
-     "timestamp": "2020-03-31 14:33:50",
-     "value": 20.29
+      "timestamp": "2020-03-31 14:33:50",
+      "value": 20.29
     },
     {
-     "timestamp": "2020-03-31 14:33:47",
-     "value": 20.29
+      "timestamp": "2020-03-31 14:33:47",
+      "value": 20.29
     },
     {
-     "timestamp": "2020-03-31 14:33:44",
-     "value": 20.29
+      "timestamp": "2020-03-31 14:33:44",
+      "value": 20.29
     },
     {
-     "timestamp": "2020-03-31 14:33:41",
-     "value": 20.4
+      "timestamp": "2020-03-31 14:33:41",
+      "value": 20.4
     },
     {
-     "timestamp": "2020-03-31 14:33:36",
-     "value": 20.5
+      "timestamp": "2020-03-31 14:33:36",
+      "value": 20.5
     },
     {
-     "timestamp": "2020-03-31 14:33:33",
-     "value": 20.6
+      "timestamp": "2020-03-31 14:33:33",
+      "value": 20.6
     }
-   ]
- }
+    ]
+  }
 }
 ```
 
@@ -139,109 +139,109 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 ### レスポンスの例
 ```
 {
- "response": [
+  "response": [
   {
     "date": "2020-03-31",
     "temperature": [
     {
-     "timestamp": "2020-03-31 00:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 00:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 01:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 01:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 02:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 02:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 03:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 03:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 04:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 04:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 05:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 05:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 06:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 06:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 07:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 07:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 08:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 08:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 09:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 09:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 10:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 10:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 11:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 11:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 12:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 12:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 13:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 13:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 14:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 14:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 15:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 15:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 16:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 16:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 17:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 17:00:00",
+      "value": xx.x
     },
     {
       "timestamp": "2020-03-31 18:00:00",
       "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 19:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 19:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 20:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 20:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 21:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 21:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 22:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 22:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 23:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 23:00:00",
+      "value": xx.x
     }
-   ]
+    ]
   }
- ]
+  ]
 }
 ```
 
@@ -259,210 +259,210 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 ### レスポンスの例
 ```
 {
- "response": [
+  "response": [
   {
     "date": "2020-03-31",
     "temperature": [
     {
-     "timestamp": "2020-03-31 00:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 00:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 01:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 01:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 02:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 02:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 03:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 03:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 04:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 04:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 05:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 05:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 06:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 06:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 07:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 07:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 08:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 08:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 09:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 09:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 10:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 10:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 11:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 11:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 12:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 12:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 13:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 13:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 14:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 14:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 15:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 15:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 16:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 16:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 17:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 17:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 18:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 18:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 19:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 19:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 20:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 20:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 21:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 21:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 22:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 22:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 23:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 23:00:00",
+      "value": xx.x
     }
-   ]
+    ]
   },
   {
     "date": "2020-04-01",
     "temperature": [
     {
-     "timestamp": "2020-04-01 00:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 00:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 01:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 01:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 02:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 02:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 03:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 03:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 04:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 04:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 05:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 05:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 06:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 06:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 07:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 07:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 08:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 08:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 09:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 09:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 10:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 10:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 11:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 11:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 12:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 12:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 13:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 13:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 14:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 14:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 15:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 15:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 16:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 16:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 17:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 17:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 18:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 18:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 19:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 19:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 20:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 20:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 21:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 21:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 22:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 22:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-31 23:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-31 23:00:00",
+      "value": xx.x
     }
-   ]
+    ]
   }
- ]
+  ]
 }
 ```
 
@@ -480,45 +480,45 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 ### レスポンスの例
 ```
 {
- "response": [
+  "response": [
   {
     "date": "2020-03-31",
     "temperature": [
     {
-     "timestamp": "2020-03-31 21:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 21:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 22:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 22:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-03-31 23:00:00",
-     "value": xx.x
+      "timestamp": "2020-03-31 23:00:00",
+      "value": xx.x
     }
-   ]
+    ]
   },
   {
     "date": "2020-04-01",
     "temperature": [
     {
-     "timestamp": "2020-04-01 00:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 00:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 01:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 01:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 02:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 02:00:00",
+      "value": xx.x
     },
     {
-     "timestamp": "2020-04-01 03:00:00",
-     "value": xx.x
+      "timestamp": "2020-04-01 03:00:00",
+      "value": xx.x
     }
-   ]
+    ]
   }
- ]
+  ]
 }
 ```
