@@ -42,7 +42,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices
         "co2",
         "water_level"
       ],
-      "sensing_interval": 3
+      "interval": 3
     },
     {
       "device_id": "2",
@@ -51,7 +51,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices
         "humidity",
         "light"
       ],
-      "sensing_interval": 3
+      "interval": 3
     },
     {
       "device_id": "3",
@@ -60,7 +60,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices
         "humidity",
         "light"
       ],
-      "sensing_interval": 3
+      "interval": 3
     },
     {
       "device_id": "4",
@@ -69,7 +69,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices
         "humidity",
         "pressure"
       ],
-      "sensing_interval": 1
+      "interval": 1
     }   
   ]
 }
@@ -97,7 +97,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1
         "co2",
         "water_level"
       ],
-      "sensing_interval": 3
+      "interval": 3
     }
 }
 ```
