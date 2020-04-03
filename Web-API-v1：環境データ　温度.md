@@ -5,7 +5,7 @@
 
 
 
-## エンドポイントの形式
+### エンドポイントの形式
 データ取得に関するエンドポイントに対しては3つの形式に対応しています。
 
 ```
@@ -25,7 +25,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]/tempera
 
 
 
-## リクエストの例
+### リクエストの例
 ### 説明
 デバイスIDが1のセンシングデバイスからリクエスト発生時における最新のデータを20件取得する。
 
@@ -34,7 +34,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature
 ```
 
 
-## レスポンスの例
+### レスポンスの例
 ```
 {
  "response":
@@ -127,7 +127,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature
 
 
 
-## リクエストの例
+### リクエストの例
 ### 説明
 デバイスIDが1のセンシングデバイスから2020年3月31日の終日に対するデータを1時間間隔で取得する。
 
@@ -247,7 +247,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 
 
 
-### リクエストの例
+#### リクエストの例
 #### 説明
 デバイスIDが1のセンシングデバイスから2020年3月31日から2020年4月1日までのデータを1時間間隔で取得する。
 
@@ -256,7 +256,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 ```
 
 
-### レスポンスの例
+#### レスポンスの例
 ```
 {
  "response": [
@@ -468,7 +468,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 
 
 
-## リクエストの例
+### リクエストの例
 ### 説明
 デバイスIDが1のセンシングデバイスから2020年3月31日21時から2020年4月1日3時までのデータを1時間間隔で取得する。
 
@@ -477,7 +477,7 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/1/temperature/date/
 ```
 
 
-## レスポンスの例
+### レスポンスの例
 ```
 {
  "response": [
