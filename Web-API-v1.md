@@ -10,13 +10,14 @@ IoTOMATOでは、デバイス部のセンシングデバイスから収集した
 データ取得に関するエンドポイントに対しては3つの形式に対応しています。
 環境データ
 
+
+## リクエストの例
 ```
 GET http://172.29.156.52/iotomato/api/v1/environment/devices
-GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]
 ```
 
 
-
+## レスポンスの例
 ```
 {
   "response": [
@@ -65,8 +66,13 @@ GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]
 
 
 
+## リクエストの例
+```
+GET http://172.29.156.52/iotomato/api/v1/environment/devices/[device-id]
+```
 
 
+## レスポンスの例
 ```
 {
   "response": 
