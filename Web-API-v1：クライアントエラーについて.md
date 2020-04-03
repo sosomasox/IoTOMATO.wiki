@@ -14,5 +14,8 @@ HTTP/1.1 404 Not Found
 ```
 HTTP/1.1 400 Bad Request
 
-{"message":"Bad Request"}
+{
+  "message": "Bad Request"
+  "documentation_url": ""
+}
 ```
