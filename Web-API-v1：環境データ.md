@@ -27,12 +27,12 @@ GET http://172.29.156.52/iotomato/api/v1/environment
     {
        "devices_num": 4,
        "sensor_type": [
-        "temperature",
-        "humidity",
-        "pressure",
-        "light",
-        "co2",
-        "water_level"
+         "temperature",
+         "humidity",
+         "pressure",
+         "light",
+         "co2",
+         "water_level"
        ]
     }
 }
