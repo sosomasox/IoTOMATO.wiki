@@ -118,7 +118,8 @@ GET http://172.29.156.52/iotomato/api/v1/soil/devices/1/temperature
       "timestamp": "2020-03-31 14:33:33",
       "value": 20.6
     }
-    ]
+    ],
+    "unit": "deg C"
   }
 }
 ```
@@ -237,7 +238,8 @@ GET http://172.29.156.52/iotomato/api/v1/soil/devices/1/temperature/date/2020-03
       "timestamp": "2020-03-31 23:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "deg C"
   }
   ]
 }
@@ -357,7 +359,8 @@ GET http://172.29.156.52/iotomato/api/v1/soil/devices/1/temperature/date/2020-03
       "timestamp": "2020-03-31 23:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "deg C"
   },
   {
     "date": "2020-04-01",
@@ -458,7 +461,8 @@ GET http://172.29.156.52/iotomato/api/v1/soil/devices/1/temperature/date/2020-03
       "timestamp": "2020-04-31 23:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "deg C"
   }
   ]
 }
@@ -494,7 +498,8 @@ GET http://172.29.156.52/iotomato/api/v1/soil/devices/1/temperature/date/2020-03
       "timestamp": "2020-03-31 23:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "deg C"
   },
   {
     "date": "2020-04-01",
@@ -515,7 +520,8 @@ GET http://172.29.156.52/iotomato/api/v1/soil/devices/1/temperature/date/2020-03
       "timestamp": "2020-04-01 03:00:00",
       "value": xx.x
     }
-    ]
+    ],
+    "unit": "deg C"
   }
   ]
 }
